@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ru" data-type="service">
+<html lang="ru" data-type="service" data-preview>
 <head>
   <meta charset="utf-8">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
@@ -26,12 +26,12 @@
       <nav id="navigation" class="nav" aria-label="Разделы сайта">
         <a href="#services">Услуги</a><a href="#calculator">Калькулятор</a><a href="#works">Наши работы</a><a href="#reviews">Отзывы</a><a href="#contacts">Контакты</a>
         <div class="mobile-contacts">
-          <a data-phone href="#contacts">+7 (___) ___-__-__</a>
+          <a data-phone href="#contacts">Перезвоним за 10–15 минут</a>
           <a href="#contacts" data-messenger="whatsapp">WhatsApp</a><a href="#contacts" data-messenger="telegram">Telegram</a>
         </div>
       </nav>
       <div class="header-actions">
-        <div class="header-contact"><a data-phone href="#contacts">+7 (___) ___-__-__</a><small data-hours>График уточняется</small></div>
+        <div class="header-contact"><a data-phone href="#contacts">Перезвоним за 10–15 минут</a><small data-hours hidden></small></div>
         <a class="social social-wa" href="#contacts" data-messenger="whatsapp" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 18.5 4 22l3.6-1a9 9 0 1 0-2.6-2.5Z"/><path d="M8 8c0 3.8 4 7.8 7.8 7.8l1.2-2.4-2.4-1.1-.9 1.1a7 7 0 0 1-3.1-3.1l1.1-.9L10.5 7 8 8Z"/></svg></a>
         <a class="social social-tg" href="#contacts" data-messenger="telegram" aria-label="Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 18-7-4 18-6-5-3 3v-6l-5-3Zm5 3 8-6m-5 9 5-9"/></svg></a>
         <button class="button button-outline" type="button" data-dialog="Заказать звонок">Заказать звонок</button>
@@ -50,6 +50,7 @@
             <a class="button button-primary" href="#calculator">Рассчитать стоимость <span aria-hidden="true">↗</span></a>
             <button type="button" class="hero-link" data-dialog="Записаться на бесплатный замер" data-lead-type="measurement">Записаться на замер</button>
           </div>
+          <p class="hero-benefit"><span aria-hidden="true">✓</span> Бесплатный замер + образцы профилей</p>
           <form class="hero-form lead-form" method="post" action="send.php" data-lead-type="price_list">
             <input type="text" name="user_nickname" hidden tabindex="-1" autocomplete="off">
             <input type="hidden" name="csrf_token">
@@ -67,7 +68,7 @@
     </section>
     <div class="benefit-bar">
       <div class="wrap benefit-inner">
-        <div><span class="benefit-icon" aria-hidden="true">⌖</span><p><strong>Бесплатный замер</strong><small>С образцами профилей</small></p></div>
+        <div><span class="benefit-icon" aria-hidden="true">⌖</span><p><strong>Подбор остекления</strong><small>Тёплое, холодное и панорамное</small></p></div>
         <div><span class="benefit-icon" aria-hidden="true">□</span><p><strong>Остекление по размеру</strong><small>Балконы, окна и террасы</small></p></div>
         <div><span class="benefit-icon" aria-hidden="true">✓</span><p><strong>Монтаж по договору</strong><small>Согласуем смету до работ</small></p></div>
       </div>
@@ -116,7 +117,15 @@
     </section>
     <section class="section advantages" aria-labelledby="advantages-title">
       <div class="wrap">
-        <div class="section-heading"><h2 id="advantages-title">Что согласуем до монтажа</h2><p>Все решения, от профиля до отделки откосов, обсуждаем на замере.</p></div>
+        <div class="section-heading"><h2 id="advantages-title">Почему нам доверяют</h2><p>На замере согласуем состав работ, материалы и смету.</p></div>
+        <div class="trust-panel">
+          <p class="trust-note">Пример показателей для демо</p>
+          <dl class="trust-grid">
+            <div><dt>Опыт в остеклении</dt><dd>8 лет</dd></div>
+            <div><dt>Выполненные объекты</dt><dd>1 200+</dd></div>
+            <div><dt>Гарантия по договору</dt><dd>5 лет</dd></div>
+          </dl>
+        </div>
         <div class="advantage-grid">
           <article><span aria-hidden="true">▤</span><h3>Договор и смета</h3><p>Фиксируем состав работ, цену и сроки в договоре.</p></article>
           <article><span aria-hidden="true">⊞</span><h3>Профили и фурнитура</h3><p>Покажем образцы и подберём удобное открывание створок.</p></article>
@@ -127,11 +136,12 @@
     </section>
     <section class="section works-section" id="works" aria-labelledby="works-title">
       <div class="wrap">
-        <div class="section-heading"><h2 id="works-title">Как меняется пространство</h2><p>Демонстрационные примеры балконов, окон и стеклянных перегородок.</p></div>
+        <div class="section-heading"><h2 id="works-title">Как меняется пространство</h2><p>Примеры остекления со сгенерированными иллюстрациями.</p></div>
         <div class="filters flex flex-wrap" id="work-filters" role="group" aria-label="Категории портфолио">
-          <button type="button" aria-pressed="true" data-filter="all">Все работы</button><button type="button" aria-pressed="false" data-filter="balcony">Балконы</button><button type="button" aria-pressed="false" data-filter="windows">Окна</button><button type="button" aria-pressed="false" data-filter="glass">Стекло</button>
+          <button type="button" aria-pressed="true" data-filter="all">Все работы</button><button type="button" aria-pressed="false" data-filter="balcony">Балкон</button><button type="button" aria-pressed="false" data-filter="loggia">Лоджия</button><button type="button" aria-pressed="false" data-filter="panoramic">Панорама</button><button type="button" aria-pressed="false" data-filter="windows">Окна</button><button type="button" aria-pressed="false" data-filter="glass">Стекло</button>
         </div>
-        <article class="feature-work" data-category="balcony">
+        <p id="work-count" class="sr-only" role="status"></p>
+        <article class="feature-work" data-category="loggia panoramic">
           <div class="comparison" id="comparison">
             <img src="assets/loggia.webp" width="768" height="341" alt="Лоджия после утепления и отделки" loading="lazy">
             <img class="before-photo" src="assets/before.webp" width="768" height="341" alt="Лоджия до утепления и отделки" loading="lazy">
@@ -180,6 +190,7 @@
           <input type="hidden" name="csrf_token">
           <label class="sr-only" for="contact-phone">Телефон</label><input id="contact-phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required>
           <button class="button button-primary" type="submit">Вызвать замерщика</button>
+          <p class="measurement-note">Приедем с образцами профилей</p>
           <p class="form-status" role="status" hidden></p>
         </form>
       </div>
@@ -189,13 +200,23 @@
     <div class="wrap">
       <div class="footer-grid">
         <a class="brand" href="#" aria-label="На главную"><img src="assets/mark.svg" width="38" height="38" alt=""><span><strong data-company>Контур</strong><small>остекление</small></span></a>
-        <div><strong>Контакты</strong><a data-phone href="#contacts">+7 (___) ___-__-__</a><p><span data-city>Екатеринбург</span> · <span data-address>[Адрес офиса]</span></p><p data-hours>График уточняется</p></div>
+        <div><strong>Контакты</strong><a data-phone href="#contacts">Перезвоним за 10–15 минут</a><p><span data-city>Екатеринбург</span><span data-address hidden></span></p><p data-hours hidden></p></div>
         <div><strong>Мессенджеры</strong><a href="#contacts" data-messenger="whatsapp">WhatsApp</a><a href="#contacts" data-messenger="telegram">Telegram</a></div>
         <div><strong>Реквизиты</strong><p>ИНН <span data-inn>[ИНН]</span></p><p>ОГРН <span data-ogrn>[ОГРН]</span></p><button class="plain-button" id="privacy-open" type="button">Политика конфиденциальности</button></div>
       </div>
       <p class="footer-note">Демонстрационный сайт. Изображения и расчёты приведены для примера.</p>
     </div>
   </footer>
+  <details class="messenger-widget" id="messenger-widget">
+    <summary aria-label="Написать в WhatsApp или Telegram">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5H4l1.5-4A8.5 8.5 0 1 1 21 11.5Z"/><path d="M9 11.5h7m-7 3h4"/></svg>
+      <span>Написать</span>
+    </summary>
+    <div class="messenger-panel">
+      <a href="#contacts" data-messenger="whatsapp"><span class="messenger-mark messenger-wa" aria-hidden="true">WA</span>WhatsApp</a>
+      <a href="#contacts" data-messenger="telegram"><span class="messenger-mark messenger-tg" aria-hidden="true">TG</span>Telegram</a>
+    </div>
+  </details>
   <dialog id="lead-dialog" aria-labelledby="dialog-title">
     <button class="dialog-close" type="button" data-close aria-label="Закрыть окно">×</button>
     <h2 id="dialog-title">Оставить заявку</h2>
@@ -207,6 +228,7 @@
         <input type="hidden" name="csrf_token">
         <label for="dialog-phone">Телефон</label><input id="dialog-phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required>
         <button class="button button-primary" type="submit">Оставить заявку</button>
+        <p class="measurement-note" id="modal-measurement-note" hidden>Приедем с образцами профилей</p>
         <p class="form-status" role="status" hidden></p>
       </form>
     </div>
